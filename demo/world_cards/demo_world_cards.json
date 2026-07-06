@@ -1,0 +1,47 @@
+[
+  {
+    "world_id": "a_certain_scientific_railgun",
+    "world_name": "A Certain Scientific Railgun",
+    "setting_summary": "A modern academy city world with science-based supernatural abilities.",
+    "visual_style": {
+      "line_style": "clean modern anime line art",
+      "color_palette": "bright and clean colors",
+      "character_proportion": "modern anime teenage character proportions",
+      "common_visual_elements": [
+        "school uniforms",
+        "modern city",
+        "academy environment",
+        "electric power effects"
+      ]
+    },
+    "semantic_rules": {
+      "allowed_attributes": [
+        "school uniform",
+        "modern casual clothing",
+        "urban background",
+        "scientific devices",
+        "electric power effects",
+        "academy student identity"
+      ],
+      "unlikely_attributes": [
+        "medieval armor",
+        "magic staff",
+        "ancient fantasy robe",
+        "dragon knight equipment"
+      ],
+      "forbidden_attributes": [
+        "high fantasy dragon mount",
+        "wand-based magic school setting",
+        "ancient cultivation sect identity"
+      ],
+      "technology_level": "modern science",
+      "power_system": "science-based supernatural abilities",
+      "common_scenes": [
+        "school",
+        "academy city",
+        "laboratory",
+        "urban street"
+      ]
+    }
+  }
+]

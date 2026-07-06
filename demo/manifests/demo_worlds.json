@@ -1,0 +1,20 @@
+[
+  {
+    "world_id": "world_samurai",
+    "world_name": "Samurai Fantasy World",
+    "reference_images": [
+      "data/worlds/world_samurai/ref_001.png",
+      "data/worlds/world_samurai/ref_002.png",
+      "data/worlds/world_samurai/ref_003.png"
+    ]
+  },
+  {
+    "world_id": "world_cyberpunk",
+    "world_name": "Cyberpunk World",
+    "reference_images": [
+      "data/worlds/world_cyberpunk/ref_001.png",
+      "data/worlds/world_cyberpunk/ref_002.png",
+      "data/worlds/world_cyberpunk/ref_003.png"
+    ]
+  }
+]

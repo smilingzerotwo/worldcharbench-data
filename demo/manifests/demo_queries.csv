@@ -1,0 +1,4 @@
+image_path,world_id,split
+data/query/q_naruto_001.png,naruto,test
+data/query/q_onepiece_001.png,onepiece,test
+data/query/q_bleach_001.png,bleach,test

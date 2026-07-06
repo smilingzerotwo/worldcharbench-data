@@ -1,0 +1,17 @@
+[
+  {
+    "character_id": "query_001",
+    "gt_world_id": "world_samurai",
+    "image_paths": [
+      "data/queries/query_001/front.png",
+      "data/queries/query_001/full_body.png"
+    ]
+  },
+  {
+    "character_id": "query_002",
+    "gt_world_id": "world_cyberpunk",
+    "image_paths": [
+      "data/queries/query_002/front.png"
+    ]
+  }
+]
